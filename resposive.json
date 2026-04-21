@@ -1,0 +1,133 @@
+{
+  "passengers": [
+    {
+      "type": "ADT",
+      "lastName": "TEST",
+      "name": "TEST",
+      "nationality": "VE",
+      "birthdate": "2000-01-01",
+      "document": {
+        "number": "12123123",
+        "type": "ID"
+      },
+      "gender": "M",
+      "phone": {
+        "number": "1231231234",
+        "countryCode": "40"
+      },
+      "email": "test@yopmail.com"
+    }
+  ],
+  "emergencyContact": {
+    "firstName": "test",
+    "lastName": "test",
+    "email": "test2@yopmail.com",
+    "phone": {
+      "number": "12123123",
+      "countryCode": "+58"
+    }
+  },
+  "currency": "usd",
+  "segments": {
+    "going": [
+      {
+        "classCode": "X",
+        "flightNumber": 320,
+        "airline": "5R",
+        "departureInfo": {
+          "dateTime": "2026-03-25 11:00:00",
+          "locationCode": "CCS"
+        },
+        "arrivalInfo": {
+          "dateTime": "2026-03-25 12:00:00",
+          "locationCode": "MAR"
+        }
+      }
+    ],
+    "goBack": []
+  },
+  "user": {
+    "_id": "69b994bc0077e76a7b9900e1",
+    "role": "admin",
+    "iat": 1774299019,
+    "exp": 5374299019
+  }
+}
+
+{
+  "echo_token": "XXTEST_APISHOPPV2",
+  "maximum_connections": 1,
+  "air_price": true,
+  "air_price_options": {
+    "priced_manual_currency": "USD"
+  },
+  "ancillaries_price": true,
+  "air_itinerary_information": [
+    {
+      "order": 1,
+      "reservation_booking_designator_code": "X",
+      "flight_number": 320,
+      "number_in_party": 1,
+      "carrier": "ES",
+      "arrival_information": {
+        "location_code": "MAR"
+      },
+      "departure_information": {
+        "date": "2026-03-25",
+        "time": "1100",
+        "location_code": "CCS"
+      }
+    }
+  ],
+  "date_time": "2026-03-23T20:51:37Z",
+  "point_of_sale": {
+    "agent_id": "PTY00ESAK",
+    "agent_preferred_language": "es-VE",
+    "country": "PA",
+    "kiu_device_id": "MAO005RW01",
+    "preferred_display_currency": "USD",
+    "user": "ES"
+  },
+  "passenger_information": [
+    {
+      "foid_id": "12123123",
+      "foid_type": "NI",
+      "passenger_type_code": "ADT",
+      "name": "TEST",
+      "passenger_reference_order": 1,
+      "surname": "TEST",
+      "birthdate": "01ENE00"
+    }
+  ],
+  "contact_information": {
+    "email_list": [
+      {
+        "email_address": "test@yopmail.com"
+      }
+    ],
+    "mobile_list": [
+      {
+        "mobile_number": 1231231234,
+        "international_code": "40",
+        "language_code": "ES"
+      }
+    ],
+    "emergency_contact_list": [
+      {
+        "phone_country": "VE",
+        "phone_detail": "+58 12123123",
+        "contact_person": "test test"
+      }
+    ]
+  },
+  "time_limits_criteria": {
+    "booking_ticket_time_limit": {
+      "auto_cancel": true,
+      "manual": {
+        "date": "2026-03-24",
+        "time": "1651",
+        "city": "CCS"
+      }
+    }
+  }
+}

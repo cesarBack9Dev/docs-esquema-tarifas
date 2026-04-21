@@ -1,0 +1,9 @@
+{
+  "name": "visualizados-markdown",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "update-docs": "node scripts/update-manifest.js",
+    "start": "node scripts/watch-docs.js"
+  }
+}

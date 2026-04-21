@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visor de Documentación</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== TOPBAR ===== -->
+  <header id="topbar">
+    <div class="topbar-left">
+      <button id="sidebar-toggle" class="icon-btn" title="Mostrar/ocultar panel lateral" aria-label="Toggle sidebar">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <span class="topbar-title">📚 Documentación</span>
+    </div>
+    <div class="topbar-right">
+      <button id="theme-toggle" class="icon-btn" title="Cambiar tema claro / oscuro" aria-label="Toggle theme">
+        <span id="theme-icon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== LAYOUT ===== -->
+  <div id="layout">
+
+    <!-- Sidebar izquierdo -->
+    <aside id="sidebar">
+      <div id="sidebar-inner">
+        <p class="sidebar-section-title">ARCHIVOS</p>
+        <nav id="file-tree" aria-label="Árbol de archivos"></nav>
+      </div>
+    </aside>
+
+    <!-- Overlay para cerrar sidebar en móvil -->
+    <div id="overlay"></div>
+
+    <!-- Área de contenido -->
+    <main id="main">
+      <!-- Pantalla de bienvenida -->
+      <div id="welcome">
+        <div class="welcome-inner">
+          <div class="welcome-emoji">📄</div>
+          <h1>Visor de Documentación</h1>
+          <p>Selecciona un archivo del panel lateral para comenzar a leer.</p>
+          <p class="hint">
+            ¿Agregaste archivos nuevos? Ejecuta <code>npm run update-docs</code> y recarga la página.
+          </p>
+        </div>
+      </div>
+      <!-- Contenido Markdown renderizado -->
+      <article id="markdown-body" hidden></article>
+    </main>
+
+  </div>
+
+  <!--
+    Orden de carga crítico:
+      1. mermaid.js  — necesario antes de app.js
+      2. marked.js   — necesario antes de app.js
+      3. manifest.js — declara window.MANIFEST (generado por generate-manifest.bat)
+      4. app.js      — lógica principal
+  -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@9/marked.min.js"></script>
+  <script src="docs/manifest.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
